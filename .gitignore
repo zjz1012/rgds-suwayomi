@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+build/
+dist/
+local_card/
+*.zip
+.workbuddy/
+.DS_Store
+Thumbs.db
